@@ -1,0 +1,20 @@
+{
+  "data_sha256": "f4d11e6798b8d29b6829984952b04adcc470d9bf70dd7e56c7985cd8e316c4bf",
+  "numpy": "2.1.2",
+  "scipy": "1.14.1",
+  "torch": "2.8.0+cpu",
+  "python": "3.12.3",
+  "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "threads": 1,
+  "steps": 3500,
+  "seeds": [
+    17,
+    23,
+    31
+  ],
+  "pde_points_per_step": 384,
+  "boundary_initial_points": 115,
+  "early_observations": 160,
+  "late_points": 10160,
+  "late_residual_points": 9906
+}

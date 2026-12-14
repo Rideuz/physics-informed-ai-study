@@ -1,0 +1,6 @@
+data/*
+!data/README.md
+.build/
+.venv/
+__pycache__/
+*.pyc
