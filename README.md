@@ -19,8 +19,8 @@ physics-informed-ai-study/
 ├── docs/
 │   ├── figures/                  # Графики эксперимента (3 PNG) и схемы 12 решений
 │   ├── comparison.xlsx           # Сравнительная таблица решений и сводка метрик
-│   ├── presentation.pptx         # Полная презентация
-│   ├── presentation-short.pptx   # Презентация для защиты
+│   ├── presentation.pptx         # Итоговая презентация (13 слайдов)
+│   ├── presentation.pdf          # Итоговая презентация (PDF)
 │   ├── report.docx               # Исследовательский отчёт (Word)
 │   ├── report.pdf                # Исследовательский отчёт (PDF)
 │   ├── solutions.tsv             # Структурированные данные по 12 решениям
