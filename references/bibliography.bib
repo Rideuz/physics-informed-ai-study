@@ -1,0 +1,281 @@
+% ==============================================================================
+% Базовые источники [1]–[14]
+% ==============================================================================
+
+@article{raissi2019physics,
+  author  = {Raissi, Maziar and Perdikaris, Paris and Karniadakis, George Em},
+  title   = {Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations},
+  journal = {Journal of Computational Physics},
+  year    = {2019},
+  volume  = {378},
+  pages   = {686--707},
+  doi     = {10.1016/j.jcp.2018.10.045}
+}
+
+@article{karniadakis2021physics,
+  author  = {Karniadakis, George Em and Kevrekidis, Ioannis G. and Lu, Lu and Perdikaris, Paris and Wang, Sifan and Yang, Liu},
+  title   = {Physics-informed machine learning},
+  journal = {Nature Reviews Physics},
+  year    = {2021},
+  volume  = {3},
+  number  = {6},
+  pages   = {422--440},
+  doi     = {10.1038/s42254-021-00314-5}
+}
+
+@inproceedings{krishnapriyan2021characterizing,
+  author    = {Krishnapriyan, Aditi S. and Gholami, Amir and Zhe, Shandian and Kirby, Robert M. and Mahoney, Michael W.},
+  title     = {Characterizing possible failure modes in physics-informed neural networks},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2021},
+  volume    = {34},
+  pages     = {26548--26560},
+  url       = {https://proceedings.neurips.cc/paper/2021/hash/df438e5206f31600e6ae4af72f2725f1-Abstract.html}
+}
+
+@misc{wang2023expert,
+  author        = {Wang, Sifan and Sankaran, Shyam and Wang, Hanwen and Perdikaris, Paris},
+  title         = {An Expert's Guide to Training Physics-informed Neural Networks},
+  year          = {2023},
+  eprint        = {2308.08468},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2308.08468},
+  url           = {https://arxiv.org/abs/2308.08468}
+}
+
+@inproceedings{li2021fourier,
+  author    = {Li, Zongyi and Kovachki, Nikola and Azizzadenesheli, Kamyar and Liu, Burigede and Bhattacharya, Kaushik and Stuart, Andrew and Anandkumar, Anima},
+  title     = {Fourier Neural Operator for Parametric Partial Differential Equations},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2021},
+  doi       = {10.48550/arXiv.2010.08895},
+  url       = {https://openreview.net/forum?id=c8P9NQVtmnO}
+}
+
+@article{li2024pino,
+  author  = {Li, Zongyi and Zheng, Hongkai and Kovachki, Nikola and Jin, David and Chen, Haoxuan and Liu, Burigede and Azizzadenesheli, Kamyar and Anandkumar, Anima},
+  title   = {Physics-Informed Neural Operator for Learning Partial Differential Equations},
+  journal = {ACM/IMS Journal of Data Science},
+  year    = {2024},
+  volume  = {1},
+  number  = {3},
+  pages   = {1--27},
+  doi     = {10.1145/3648506},
+  note    = {Preprint arXiv:2111.03794 (2021)}
+}
+
+@article{lu2021hard,
+  author  = {Lu, Lu and Pestourie, Rapha{\"e}l and Yao, Wenjie and Wang, Zhicheng and Verdugo, Francesc and Johnson, Steven G.},
+  title   = {Physics-Informed Neural Networks with Hard Constraints for Inverse Design},
+  journal = {SIAM Journal on Scientific Computing},
+  year    = {2021},
+  volume  = {43},
+  number  = {6},
+  pages   = {B1105--B1132},
+  doi     = {10.1137/21M1397908}
+}
+
+@inproceedings{takamoto2022pdebench,
+  author    = {Takamoto, Makoto and Praditia, Timothy and Leiteritz, Raphael and MacKinlay, Dan and Alesiani, Francesco and Pfl{\"u}ger, Dirk and Niepert, Mathias},
+  title     = {{PDEBench}: An Extensive Benchmark for Scientific Machine Learning},
+  booktitle = {Advances in Neural Information Processing Systems (Datasets and Benchmarks Track)},
+  year      = {2022},
+  volume    = {35},
+  pages     = {1596--1611},
+  doi       = {10.48550/arXiv.2210.07182},
+  note      = {DaRUS Dataset DOI: 10.18419/darus-2986}
+}
+
+@misc{kaggle_burgers_v1,
+  author       = {Hriday},
+  title        = {Burgers' Equation Dataset (Version 1)},
+  howpublished = {Kaggle},
+  url          = {https://www.kaggle.com/datasets/hridaym25/burgers-equation-dataset/versions/1}
+}
+
+@misc{raissi_burgers_shock_mat,
+  author       = {Raissi, Maziar and Perdikaris, Paris and Karniadakis, George Em},
+  title        = {{PINNs}: Physics Informed Deep Learning -- Dataset \texttt{burgers\_shock.mat}},
+  howpublished = {GitHub repository \texttt{maziarraissi/PINNs}},
+  url          = {https://github.com/maziarraissi/PINNs/blob/master/appendix/Data/burgers_shock.mat}
+}
+
+@article{virtanen2020scipy,
+  author  = {Virtanen, Pauli and Gommers, Ralf and Oliphant, Travis E. and Haberland, Matt and Reddy, Tyler and Cournapeau, David and others},
+  title   = {{SciPy} 1.0: fundamental algorithms for scientific computing in {Python}},
+  journal = {Nature Methods},
+  year    = {2020},
+  volume  = {17},
+  number  = {3},
+  pages   = {261--272},
+  doi     = {10.1038/s41592-019-0686-2},
+  note    = {Documentation for \texttt{scipy.integrate.solve\_ivp} (RK45): https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve\_ivp.html}
+}
+
+@article{lu2021deeponet,
+  author  = {Lu, Lu and Jin, Pengzhan and Pang, Guofei and Zhang, Zhongqiang and Karniadakis, George Em},
+  title   = {Learning nonlinear operators via {DeepONet} based on the universal approximation theorem of operators},
+  journal = {Nature Machine Intelligence},
+  year    = {2021},
+  volume  = {3},
+  number  = {3},
+  pages   = {218--229},
+  doi     = {10.1038/s42256-021-00302-5}
+}
+
+@article{kochkov2021machine,
+  author  = {Kochkov, Dmitrii and Smith, Jamie A. and Alieva, Ayya and Wang, Qing and Brenner, Michael P. and Hoyer, Stephan},
+  title   = {Machine learning--accelerated computational fluid dynamics},
+  journal = {Proceedings of the National Academy of Sciences of the United States of America},
+  year    = {2021},
+  volume  = {118},
+  number  = {21},
+  pages   = {e2101784118},
+  doi     = {10.1073/pnas.2101784118}
+}
+
+@article{kochkov2024neural,
+  author  = {Kochkov, Dmitrii and Yuval, Janni and Langmore, Ian and Norgaard, Peter and Smith, Jamie and Mooers, Griffin and Kl{\"o}wer, Milan and Lottes, James and Rasp, Stephan and D{\"u}ben, Peter and Hatfield, Sam and others},
+  title   = {Neural general circulation models for weather and climate},
+  journal = {Nature},
+  year    = {2024},
+  volume  = {632},
+  number  = {8027},
+  pages   = {1060--1066},
+  doi     = {10.1038/s41586-024-07744-y}
+}
+
+% ==============================================================================
+% Дополнительные источники [15]–[26]: фреймворки, бенчмарки, обзоры
+% ==============================================================================
+
+@article{lu2021deepxde,
+  author  = {Lu, Lu and Meng, Xuhui and Mao, Zhiping and Karniadakis, George Em},
+  title   = {{DeepXDE}: A Deep Learning Library for Solving Differential Equations},
+  journal = {SIAM Review},
+  year    = {2021},
+  volume  = {63},
+  number  = {1},
+  pages   = {208--228},
+  doi     = {10.1137/19M1274067}
+}
+
+@inproceedings{hennigh2021simnet,
+  author    = {Hennigh, Oliver and Narasimhan, Susheela and Nabian, Mohammad Amin and Subramaniam, Akshay and Tangsali, Kaustubh and Fang, Zhiwei and Rietmann, Max and Byeon, Wonmin and Choudhry, Sanjay},
+  title     = {{NVIDIA SimNet}: An {AI}-Accelerated Multi-Physics Simulation Framework},
+  booktitle = {Computational Science -- ICCS 2021},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer},
+  address   = {Cham},
+  year      = {2021},
+  pages     = {447--461},
+  doi       = {10.1007/978-3-030-77977-1_36}
+}
+
+@article{haghighat2021sciann,
+  author  = {Haghighat, Ehsan and Juanes, Ruben},
+  title   = {{SciANN}: A {Keras/TensorFlow} wrapper for scientific computations and physics-informed deep learning using artificial neural networks},
+  journal = {Computer Methods in Applied Mechanics and Engineering},
+  year    = {2021},
+  volume  = {373},
+  pages   = {113552},
+  doi     = {10.1016/j.cma.2020.113552}
+}
+
+@misc{zubov2021neuralpde,
+  author        = {Zubov, Kirill and McCarthy, Zoe and Ma, Yingbo and Calisto, Francesco and Pagliarino, Valerio and Azeglio, Simone and Bottero, Luca and Luj{\'a}n, Emmanuel and Sulzer, Valentin and Bharambe, Ashutosh and Vinchhi, Nand and Balakrishnan, Kaushik and Upadhyay, Devesh and Rackauckas, Chris},
+  title         = {{NeuralPDE}: Automating Physics-Informed Neural Networks ({PINNs}) with Error Approximations},
+  year          = {2021},
+  eprint        = {2107.09443},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.MS},
+  doi           = {10.48550/arXiv.2107.09443},
+  url           = {https://arxiv.org/abs/2107.09443}
+}
+
+@article{coscia2023pina,
+  author  = {Coscia, Dario and Ivagnes, Anna and Demo, Nicola and Rozza, Gianluigi},
+  title   = {Physics-Informed Neural networks for Advanced modeling},
+  journal = {Journal of Open Source Software},
+  year    = {2023},
+  volume  = {8},
+  number  = {87},
+  pages   = {5352},
+  doi     = {10.21105/joss.05352}
+}
+
+@inproceedings{hao2024pinnacle,
+  author    = {Hao, Zhongkai and Yao, Jiachen and Su, Chang and Su, Hang and Wang, Ziao and Lu, Fanzhi and Xia, Zeyu and Zhang, Yichi and Liu, Songming and Lu, Lu and Zhu, Jun},
+  title     = {{PINNacle}: A Comprehensive Benchmark of Physics-Informed Neural Networks for Solving {PDEs}},
+  booktitle = {Advances in Neural Information Processing Systems (Datasets and Benchmarks Track)},
+  year      = {2024},
+  volume    = {37},
+  pages     = {76721--76774},
+  doi       = {10.52202/079017-2442}
+}
+
+@inproceedings{ohana2024well,
+  author    = {Ohana, Ruben and McCabe, Michael and Meyer, Lucas and Morel, Rudy and Agocs, Fruzsina J. and Beneitez, Miguel and Berger, Marsha and Burkhart, Blakesley and Burns, Keaton and Dalziel, Stuart B. and others},
+  title     = {The {Well}: a Large-Scale Collection of Diverse Physics Simulations for Machine Learning},
+  booktitle = {Advances in Neural Information Processing Systems (Datasets and Benchmarks Track)},
+  year      = {2024},
+  volume    = {37},
+  pages     = {44989--45037},
+  doi       = {10.48550/arXiv.2412.00568}
+}
+
+@misc{luo2023cfdbench,
+  author        = {Luo, Yining and Chen, Yingfa and Zhang, Zhen},
+  title         = {{CFDBench}: A Large-Scale Benchmark for Machine Learning Methods in Fluid Dynamics},
+  year          = {2023},
+  eprint        = {2310.05963},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2310.05963},
+  url           = {https://arxiv.org/abs/2310.05963}
+}
+
+@article{rasp2024weatherbench2,
+  author  = {Rasp, Stephan and Hoyer, Stephan and Merose, Alexander and Langmore, Ian and Battaglia, Peter and Russell, Tyler and Sanchez-Gonzalez, Alvaro and Yang, Vivian and Carver, Rob and Agrawal, Shreya and others},
+  title   = {{WeatherBench 2}: A Benchmark for the Next Generation of Data-Driven Global Weather Models},
+  journal = {Journal of Advances in Modeling Earth Systems},
+  year    = {2024},
+  volume  = {16},
+  number  = {6},
+  pages   = {e2023MS004019},
+  doi     = {10.1029/2023MS004019}
+}
+
+@article{grossmann2024can,
+  author  = {Grossmann, Tamara G. and Komorowska, Urszula Julia and Latz, Jonas and Sch{\"o}nlieb, Carola-Bibiane},
+  title   = {Can physics-informed neural networks beat the finite element method?},
+  journal = {IMA Journal of Applied Mathematics},
+  year    = {2024},
+  volume  = {89},
+  number  = {1},
+  pages   = {143--174},
+  doi     = {10.1093/imamat/hxae011}
+}
+
+@article{mcgreivy2024weak,
+  author  = {McGreivy, Nick and Hakim, Ammar},
+  title   = {Weak baselines and reporting biases lead to overoptimism in machine learning for fluid-related partial differential equations},
+  journal = {Nature Machine Intelligence},
+  year    = {2024},
+  volume  = {6},
+  number  = {10},
+  pages   = {1256--1269},
+  doi     = {10.1038/s42256-024-00897-5}
+}
+
+@article{toscano2025pinns,
+  author  = {Toscano, Juan Diego and Oommen, Vivek and Varghese, Alan John and Zou, Zongren and Ahmadi, Nazanin and others},
+  title   = {From {PINNs} to {PIKANs}: recent advances in physics-informed machine learning},
+  journal = {Machine Learning for Computational Science and Engineering},
+  year    = {2025},
+  volume  = {1},
+  number  = {1},
+  pages   = {15},
+  doi     = {10.1007/s44379-025-00015-1}
+}
